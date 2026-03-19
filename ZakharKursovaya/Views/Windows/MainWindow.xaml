@@ -1,0 +1,27 @@
+﻿<Window x:Class="ZakharKursovaya.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ZakharKursovaya"
+        mc:Ignorable="d"
+        Title="StyleMatch - Подбор образов" Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Background="{StaticResource PrimaryBrush}" Grid.Column="0">
+            <TextBlock Text="Меню" Foreground="White" Margin="20" FontSize="18" FontWeight="Bold"/>
+            <Button Content="Каталог товаров" Margin="10" Click="NavCatalog_Click" Background="Transparent"/>
+            <Button Content="Мои образы" Margin="10" Click="NavOutfits_Click" Background="Transparent"/>
+            <Button Content="Профиль" Margin="10" Click="NavProfile_Click" Background="Transparent"/>
+            <Separator Margin="10,20" Background="#444"/>
+            <Button Content="Выход" Margin="10" Click="Exit_Click" Background="#c0392b"/>
+        </StackPanel>
+
+        <Frame x:Name="MainFrame" Grid.Column="1" NavigationUIVisibility="Hidden" Margin="20"/>
+    </Grid>
+</Window>
